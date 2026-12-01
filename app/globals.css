@@ -271,3 +271,7 @@ table.spec td:first-child { font-weight: 500; }
 @media (max-width: 860px) {
   .hero--full .hero3d { width: 100%; bottom: 42%; }
 }
+
+/* hide visible scrollbar (scrolling still works) */
+html { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar { display: none; width: 0; height: 0; }
