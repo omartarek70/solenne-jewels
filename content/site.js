@@ -35,7 +35,7 @@ const site = {
   },
   pages: {
     home: [
-      { type: 'hero', variant: 'full', eyebrow: 'Fine jewellery · Cairo', title: 'Gold, made to be worn out.', sub: 'Solid 18k gold, set by hand, made to order in an atelier in Zamalek. Nothing plated, nothing hollow, nothing made twice.', image: '/images/solenne-hero.jpg', imageAlt: 'Gold signet ring on black velvet', actions: [ { label: 'See the collections', href: '/services' }, { label: 'Book an appointment', href: '/contact', style: 'ghost' } ], meta: ['18k solid gold', 'Made to order', 'Cairo'] },
+      { type: 'hero', scene: 'ring', variant: 'full', eyebrow: 'Fine jewellery · Cairo', title: 'Gold, made to be worn out.', sub: 'Solid 18k gold, set by hand, made to order in an atelier in Zamalek. Nothing plated, nothing hollow, nothing made twice.', image: '/images/solenne-hero.jpg', imageAlt: 'Gold signet ring on black velvet', actions: [ { label: 'See the collections', href: '/services' }, { label: 'Book an appointment', href: '/contact', style: 'ghost' } ], meta: ['18k solid gold', 'Made to order', 'Cairo'] },
       { type: 'stats', items: [ { value: '18k', label: 'Solid gold' }, { value: '4', label: 'Collections' }, { value: '3', label: 'Weeks to make' }, { value: '1996', label: 'Maison founded' } ] },
       { type: 'cards', eyebrow: 'Collections', title: 'Four collections, one bench.', text: 'Everything is made by the same three jewellers, to order, from drawings you approve before we cut metal.', action: { label: 'All collections', href: '/services' }, cols: 4, items: [
         { num: '01', title: 'Signet', text: 'Hand-carved signet rings in 18k gold, with or without an engraved crest.', href: '/services/signet' },

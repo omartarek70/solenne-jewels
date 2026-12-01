@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Reveal from './reveal';
 import Accordion from './accordion';
 import ContactForm from './contact-form';
+import Hero3D from '@/components/hero-3d';
 
 function Actions({ actions }) {
   if (!actions || !actions.length) return null;
@@ -50,6 +51,7 @@ export function Section({ s }) {
               {s.image && (
                 <div className="hero__media">
                   <img src={s.image} alt={s.imageAlt || ''} />
+                  {s.scene && <Hero3D kind={s.scene} />}
                 </div>
               )}
             </div>
@@ -67,6 +69,7 @@ export function Section({ s }) {
               {s.image && (
                 <div className="hero__media">
                   <img src={s.image} alt={s.imageAlt || ''} />
+                  {s.scene && <Hero3D kind={s.scene} />}
                 </div>
               )}
             </div>
@@ -80,6 +83,7 @@ export function Section({ s }) {
               <img src={s.image} alt={s.imageAlt || ''} />
             </div>
           )}
+          {s.scene && <Hero3D kind={s.scene} />}
           <div className="container hero__body">
             {s.eyebrow && <span className="eyebrow" style={{ color: 'rgba(255,255,255,.75)' }}>{s.eyebrow}</span>}
             <h1>{s.title}</h1>
